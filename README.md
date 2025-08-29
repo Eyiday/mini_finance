@@ -38,6 +38,8 @@ Your first **development task** is to update the **Profile Page** by modifying u
 1️⃣ Open **Git Bash** or your terminal.  
 2️⃣ Navigate to your project folder:  
 
+## This project demonstrates Git operations like clone, pull, push, PR—a hands-on Mini-Finance tool.
+
 ```sh
 cd path/to/your/projects
 ```  
